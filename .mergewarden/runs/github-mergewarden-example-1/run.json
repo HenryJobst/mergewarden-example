@@ -1,0 +1,38 @@
+{
+  "answers": [],
+  "approval": null,
+  "approval_resets": 0,
+  "attempt": 1,
+  "causes": [],
+  "confirmed_diff": null,
+  "durations": {
+    "aborted": 0,
+    "done": 0,
+    "escalated": 0,
+    "implementation": 0,
+    "merge-request": 0,
+    "planning": 0
+  },
+  "escalation": null,
+  "format": 13,
+  "max_reworks": 3,
+  "phase": "planning",
+  "phase_since": "2026-12-17T15:46:40.351Z",
+  "plan_hash": null,
+  "pull_request": null,
+  "review_repeats": 0,
+  "revision": 1,
+  "rework_reason": null,
+  "reworks": 0,
+  "started_at": "2026-12-17T15:46:40.351Z",
+  "test_rejections": 0,
+  "ticket": "github:HenryJobst/mergewarden-example#1",
+  "waiting": {
+    "aborted": 0,
+    "done": 0,
+    "escalated": 0,
+    "implementation": 0,
+    "merge-request": 0,
+    "planning": 0
+  }
+}
