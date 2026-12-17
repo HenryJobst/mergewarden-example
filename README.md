@@ -7,4 +7,6 @@ looks like: a plan that needs the approval of the role human, acceptance criteri
 only the role human can release. The repository is rebuilt for every release of mergewarden, so the history
 changes; the request you see belongs to the release named in its description.
 
+`discounted_total(prices)` returns the cart total; from a total of 100 it is reduced by 10 percent, below 100 it stays unchanged.
+
 Run the tests: `python3 -m unittest -q`
