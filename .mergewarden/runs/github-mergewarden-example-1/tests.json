@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-17T15:47:27.033Z",
+  "duration_ms": 76,
+  "exit_code": 0,
+  "format": 2,
+  "max_duration_ms": null,
+  "new_files": [],
+  "omitted_new_files": 0,
+  "over_budget": false,
+  "parts": [
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-q"
+      ],
+      "directory": ".",
+      "duration_ms": 76,
+      "exit_code": 0,
+      "name": "unit",
+      "output": "----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+      "output_truncated": false,
+      "status": "passed",
+      "timed_out": false
+    }
+  ],
+  "status": "passed",
+  "timed_out": false
+}
