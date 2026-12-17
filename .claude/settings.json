@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/*token*)",
+      "Read(**/*credential*)"
+    ]
+  }
+}
