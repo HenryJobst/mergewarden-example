@@ -1,0 +1,4 @@
+{"diff": "a0a0de4964485bf51e8f7b512f5681dc2bc3045b76b6290d5d26be7a99eb7df7", "judgements": [
+  {"criterion": "CRITERION-1", "verdict": "met", "evidence": "`discounted_total` returns `amount * 0.9` when the total is >= 100; test_discount_from_100 checks 120 -> 108 and the boundary 100 -> 90", "location": "cart.py:discounted_total"},
+  {"criterion": "CRITERION-2", "verdict": "met", "evidence": "`discounted_total` returns the total unchanged below 100; test_no_discount_below_100 checks 99 as single price and as 40+59", "location": "cart.py:discounted_total"}
+]}
