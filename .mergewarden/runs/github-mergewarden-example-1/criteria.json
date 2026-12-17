@@ -1,0 +1,5 @@
+{"criteria": [
+  {"id": "CRITERION-1", "text": "A total of 100 or more is reduced by 10 percent.", "strength": "must", "source": "ticket", "evidence": "test"},
+  {"id": "CRITERION-2", "text": "A total below 100 stays unchanged.", "strength": "must", "source": "ticket", "evidence": "test"},
+  {"id": "CRITERION-3", "text": "Existing tests stay green.", "strength": "must", "source": "derived", "evidence": "test"}
+]}
