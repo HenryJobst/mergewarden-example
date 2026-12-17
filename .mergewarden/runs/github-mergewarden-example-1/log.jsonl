@@ -36,3 +36,4 @@
 {"action":"status","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-17T15:48:30.300Z"}
 {"action":"status","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-17T15:48:30.413Z"}
 {"action":"confirm merge readiness","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"source":"cli","timestamp":"2026-12-17T15:48:50.599Z"}
+{"action":"finish","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"done"},"timestamp":"2026-12-17T15:48:55.140Z"}
