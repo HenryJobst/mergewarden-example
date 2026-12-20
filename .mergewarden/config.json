@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/HenryJobst/mergewarden/main/docs/schema/config.schema.json",
+  "approval_label": "approval-required",
+  "base_branch": "main",
+  "code_approval": "critical",
+  "max_reworks": 3,
+  "ticket_approval": {
+    "merge_label": "merge-ready",
+    "plan_label": "plan-approved"
+  },
+  "tests": [
+    {
+      "name": "unit",
+      "paths": [
+        "**"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-q"
+      ]
+    }
+  ]
+}
