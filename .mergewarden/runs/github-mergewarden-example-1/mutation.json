@@ -1,0 +1,1 @@
+{"criterion": "CRITERION-3", "path": "cart.py", "line": 6, "from": "amount = total(prices)", "to": "amount = total(prices) + 1"}
