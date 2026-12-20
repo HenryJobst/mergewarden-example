@@ -16,21 +16,21 @@
     "done": 0,
     "escalated": 0,
     "implementation": 77582,
-    "merge-request": 0,
+    "merge-request": 36986,
     "planning": 31907
   },
   "escalation": null,
   "format": 13,
   "max_reworks": 3,
   "phase": "merge-request",
-  "phase_since": "2026-12-20T10:58:03.634Z",
+  "phase_since": "2026-12-20T10:58:40.620Z",
   "plan_hash": "ad76a92a4ed4a58f2324620b457f73760f0778524ab4160de9e1010d9a6445ed",
   "pull_request": {
     "number": 2,
     "url": "https://github.com/HenryJobst/mergewarden-example/pull/2"
   },
   "review_repeats": 0,
-  "revision": 3,
+  "revision": 4,
   "rework_reason": null,
   "reworks": 0,
   "stage": "build",
@@ -42,7 +42,7 @@
     "done": 0,
     "escalated": 0,
     "implementation": 0,
-    "merge-request": 0,
+    "merge-request": 36986,
     "planning": 0
   }
 }

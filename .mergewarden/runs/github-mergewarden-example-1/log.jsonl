@@ -34,3 +34,6 @@
 {"action":"status","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"implementation"},"timestamp":"2026-12-20T10:58:02.676Z"}
 {"action":"open pull request","actor":"developer","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-20T10:58:03.634Z"}
 {"action":"open pull request","actor":"developer","artifacts":[],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-20T10:58:12.081Z"}
+{"action":"status","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-20T10:58:20.363Z"}
+{"action":"status","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"timestamp":"2026-12-20T10:58:20.491Z"}
+{"action":"confirm merge readiness","actor":"human","artifacts":["run.json"],"result":{"outcome":"accepted","phase":"merge-request"},"source":"cli","timestamp":"2026-12-20T10:58:40.620Z"}
